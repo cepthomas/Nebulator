@@ -7,16 +7,10 @@
         <member name="T:Ephemera.MidiLib.ChannelState">
             <summary>Channel playing.</summary>
         </member>
-        <member name="F:Ephemera.MidiLib.ChannelControl._bgColor">
-            <summary>Initial bg color.</summary>
-        </member>
-        <member name="F:Ephemera.MidiLib.ChannelControl._selected">
-            <summary>Control is selected</summary>
-        </member>
         <member name="T:Ephemera.MidiLib.ChannelControl.StateChangeEventArgs">
             <summary>Notify host of UI changes.</summary>
         </member>
-        <member name="T:Ephemera.MidiLib.ChannelControl.SelectionChangeEventArgs">
+        <member name="T:Ephemera.MidiLib.ChannelControl.SelectChangeEventArgs">
             <summary>Notify host of UI changes.</summary>
         </member>
         <member name="T:Ephemera.MidiLib.ChannelControl.InfoClickEventArgs">
@@ -41,7 +35,7 @@
             <summary>Current volume.</summary>
         </member>
         <member name="P:Ephemera.MidiLib.ChannelControl.Selected">
-            <summary>User selection.</summary>
+            <summary>Control is selected</summary>
         </member>
         <member name="M:Ephemera.MidiLib.ChannelControl.#ctor">
             <summary>
@@ -78,88 +72,6 @@
         <member name="M:Ephemera.MidiLib.ChannelControl.ToString">
             <summary>Read me.</summary>
         </member>
-        <member name="T:Ephemera.MidiLib.ChannelState2">
-            <summary>Channel playing.</summary>
-        </member>
-        <member name="F:Ephemera.MidiLib.ChannelControl2._selected">
-            <summary>Control is selected</summary>
-        </member>
-        <member name="F:Ephemera.MidiLib.ChannelControl2._bgColor">
-            <summary>Initial bg color.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.ChannelControl2.Info1">
-            <summary>Main info for user.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.ChannelControl2.Info2">
-            <summary>Extra text for tooltip.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.ChannelControl2.DrawColor">
-            <summary>Drawing the active elements of a control.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.ChannelControl2.SelectedColor">
-            <summary>Drawing the control when selected.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.ChannelControl2.State">
-            <summary>For muting/soloing.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.ChannelControl2.Volume">
-            <summary>Current volume.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.ChannelControl2.Selected">
-            <summary>User selection.</summary>
-        </member>
-        <member name="T:Ephemera.MidiLib.ChannelControl2.StateChangeEventArgs">
-            <summary>Notify host of UI changes.</summary>
-        </member>
-        <member name="T:Ephemera.MidiLib.ChannelControl2.SelectionChangeEventArgs">
-            <summary>Notify host of UI changes.</summary>
-        </member>
-        <member name="T:Ephemera.MidiLib.ChannelControl2.InfoClickEventArgs">
-            <summary>Notify host of UI changes.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.ChannelControl2.#ctor">
-            <summary>
-            Normal constructor.
-            </summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.ChannelControl2.OnLoad(System.EventArgs)">
-            <summary>
-            Apply customization from system. Properties should be valid now.
-            </summary>
-            <param name="e"></param>
-        </member>
-        <member name="M:Ephemera.MidiLib.ChannelControl2.SldVolume_ValueChanged(System.Object,System.EventArgs)">
-            <summary>User changed volume. Usually not needed by host.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.ChannelControl2.SoloMute_Click(System.Object,System.EventArgs)">
-            <summary>Handles solo and mute.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.ChannelControl2.OnMouseClick(System.Windows.Forms.MouseEventArgs)">
-            <summary>
-            User item selection(s).
-            </summary>
-            <param name="e"></param>
-        </member>
-        <member name="M:Ephemera.MidiLib.ChannelControl2.ToString">
-            <summary>Read me.</summary>
-        </member>
-        <member name="F:Ephemera.MidiLib.ChannelControl2.components">
-            <summary> 
-            Required designer variable.
-            </summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.ChannelControl2.Dispose(System.Boolean)">
-            <summary> 
-            Clean up any resources being used.
-            </summary>
-            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
-        </member>
-        <member name="M:Ephemera.MidiLib.ChannelControl2.InitializeComponent">
-            <summary> 
-            Required method for Designer support - do not modify 
-            the contents of this method with the code editor.
-            </summary>
-        </member>
         <member name="T:Ephemera.MidiLib.SnapType">
             <summary>User selection options.</summary>
         </member>
@@ -180,99 +92,6 @@
         </member>
         <member name="F:Ephemera.MidiLib.MidiLibDefs.RES_VOLUME">
             <summary>Resolution of UI.</summary>
-        </member>
-        <member name="T:Ephemera.MidiLib.BaseEvent">
-            <summary>Base class for internal representation of midi events.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.BaseEvent.MidiChannel">
-            <summary>Channel number.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.BaseEvent.When">
-            <summary>When to send. ZERO means unknown or don't care.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.BaseEvent.Transient">
-            <summary>If true, delete after sending.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.BaseEvent.ToString">
-            <summary>Read me.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.NoteOn.Note">
-            <summary>The note number to play.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.NoteOn.Velocity">
-            <summary>Note velocity, 0 to 127.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.NoteOn.#ctor(System.Int32,System.Int32,System.Int32,Ephemera.MidiLib.MusicTime)">
-            <summary>Normal constructor.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.NoteOn.ToString">
-            <summary>Read me.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.NoteOff.Note">
-            <summary>The note number to stop.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.NoteOff.#ctor(System.Int32,System.Int32,Ephemera.MidiLib.MusicTime)">
-            <summary>Normal constructor.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.NoteOff.ToString">
-            <summary>Read me.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.Controller.Id">
-            <summary>Specific controller id.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.Controller.Value">
-            <summary>Payload.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.Controller.#ctor(System.Int32,System.Enum,System.Int32,Ephemera.MidiLib.MusicTime)">
-            <summary>Normal constructor.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.Controller.#ctor(System.Int32,System.Int32,System.Int32,Ephemera.MidiLib.MusicTime)">
-            <summary>Constructor from integer id.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.Controller.#ctor(NAudio.Midi.ControlChangeEvent)">
-            <summary>Constructor from NAudio type.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.Controller.ToString">
-            <summary>Read me.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.Patch.Id">
-            <summary>Payload.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.Patch.#ctor(System.Int32,System.Enum,Ephemera.MidiLib.MusicTime)">
-            <summary>Normal constructor.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.Patch.#ctor(System.Int32,System.Int32,Ephemera.MidiLib.MusicTime)">
-            <summary>Constructor from integer id.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.Patch.#ctor(NAudio.Midi.PatchChangeEvent)">
-            <summary>Constructor from NAudio type.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.Patch.ToString">
-            <summary>Read me.</summary>
-        </member>
-        <member name="T:Ephemera.MidiLib.Other">
-            <summary>Container for other real midi messages.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.Other.RawMessage">
-            <summary>Payload.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.Other.#ctor(System.Int32,System.Int32,Ephemera.MidiLib.MusicTime)">
-            <summary>Normal constructor.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.Other.ToString">
-            <summary>Read me.</summary>
-        </member>
-        <member name="T:Ephemera.MidiLib.Function">
-            <summary>Custom type to support runtime functions.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.Function.ScriptFunction">
-            <summary>The function to call.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.Function.#ctor(System.Int32,System.Action,Ephemera.MidiLib.MusicTime)">
-            <summary>Normal constructor.</summary>
-        </member>
-        <member name="M:Ephemera.MidiLib.Function.ToString">
-            <summary>For viewing pleasure.</summary>
         </member>
         <member name="T:Ephemera.MidiLib.IDevice">
             <summary>Abstraction layer to support all midi-like devices.</summary>
@@ -313,9 +132,6 @@
         </member>
         <member name="F:Ephemera.MidiLib.MidiDefs.MIN_CHANNEL">
             <summary>Per device.</summary>
-        </member>
-        <member name="F:Ephemera.MidiLib.MidiDefs.ALL_CHANNEL">
-            <summary>Doesn't have a specific channel.</summary>
         </member>
         <member name="F:Ephemera.MidiLib.MidiDefs.DEFAULT_DRUM_CHANNEL">
             <summary>The normal drum channel.</summary>
@@ -422,6 +238,99 @@
             </summary>
             <returns></returns>
         </member>
+        <member name="T:Ephemera.MidiLib.BaseEvent">
+            <summary>Base class for internal representation of midi events.</summary>
+        </member>
+        <member name="P:Ephemera.MidiLib.BaseEvent.MidiChannel">
+            <summary>Channel number.</summary>
+        </member>
+        <member name="P:Ephemera.MidiLib.BaseEvent.When">
+            <summary>When to send. ZERO means unknown or don't care.</summary>
+        </member>
+        <member name="P:Ephemera.MidiLib.BaseEvent.Transient">
+            <summary>If true, delete after sending.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.BaseEvent.ToString">
+            <summary>Read me.</summary>
+        </member>
+        <member name="P:Ephemera.MidiLib.NoteOn.Note">
+            <summary>The note number to play.</summary>
+        </member>
+        <member name="P:Ephemera.MidiLib.NoteOn.Velocity">
+            <summary>Note velocity, 0 to 127.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.NoteOn.#ctor(System.Int32,System.Int32,System.Int32,Ephemera.MidiLib.MusicTime)">
+            <summary>Normal constructor.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.NoteOn.ToString">
+            <summary>Read me.</summary>
+        </member>
+        <member name="P:Ephemera.MidiLib.NoteOff.Note">
+            <summary>The note number to stop.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.NoteOff.#ctor(System.Int32,System.Int32,Ephemera.MidiLib.MusicTime)">
+            <summary>Normal constructor.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.NoteOff.ToString">
+            <summary>Read me.</summary>
+        </member>
+        <member name="P:Ephemera.MidiLib.Controller.Id">
+            <summary>Specific controller id.</summary>
+        </member>
+        <member name="P:Ephemera.MidiLib.Controller.Value">
+            <summary>Payload.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.Controller.#ctor(System.Int32,System.Enum,System.Int32,Ephemera.MidiLib.MusicTime)">
+            <summary>Normal constructor.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.Controller.#ctor(System.Int32,System.Int32,System.Int32,Ephemera.MidiLib.MusicTime)">
+            <summary>Constructor from integer id.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.Controller.#ctor(NAudio.Midi.ControlChangeEvent)">
+            <summary>Constructor from NAudio type.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.Controller.ToString">
+            <summary>Read me.</summary>
+        </member>
+        <member name="P:Ephemera.MidiLib.Patch.Id">
+            <summary>Payload.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.Patch.#ctor(System.Int32,System.Enum,Ephemera.MidiLib.MusicTime)">
+            <summary>Normal constructor.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.Patch.#ctor(System.Int32,System.Int32,Ephemera.MidiLib.MusicTime)">
+            <summary>Constructor from integer id.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.Patch.#ctor(NAudio.Midi.PatchChangeEvent)">
+            <summary>Constructor from NAudio type.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.Patch.ToString">
+            <summary>Read me.</summary>
+        </member>
+        <member name="T:Ephemera.MidiLib.Other">
+            <summary>Container for other real midi messages.</summary>
+        </member>
+        <member name="P:Ephemera.MidiLib.Other.RawMessage">
+            <summary>Payload.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.Other.#ctor(System.Int32,System.Int32,Ephemera.MidiLib.MusicTime)">
+            <summary>Normal constructor.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.Other.ToString">
+            <summary>Read me.</summary>
+        </member>
+        <member name="T:Ephemera.MidiLib.Function">
+            <summary>Custom type to support runtime functions.</summary>
+        </member>
+        <member name="P:Ephemera.MidiLib.Function.ScriptFunction">
+            <summary>The function to call.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.Function.#ctor(System.Int32,System.Action,Ephemera.MidiLib.MusicTime)">
+            <summary>Normal constructor.</summary>
+        </member>
+        <member name="M:Ephemera.MidiLib.Function.ToString">
+            <summary>For viewing pleasure.</summary>
+        </member>
         <member name="T:Ephemera.MidiLib.MidiInput">
             <summary>Describes one midi input runtime.</summary>
         </member>
@@ -490,7 +399,7 @@
             <param name="sender"></param>
             <param name="e"></param>
         </member>
-        <member name="M:Ephemera.MidiLib.MidiManager.ChannelControl_SelectionChange(System.Object,Ephemera.MidiLib.ChannelControl.SelectionChangeEventArgs)">
+        <member name="M:Ephemera.MidiLib.MidiManager.ChannelControl_SelectChange(System.Object,Ephemera.MidiLib.ChannelControl.SelectChangeEventArgs)">
             <summary>
             User clicked something. Slow-time.
             </summary>
@@ -551,7 +460,7 @@
             <param name="mout"></param>
             <param name="ctrl"></param>
         </member>
-        <member name="M:Ephemera.MidiLib.MidiManager.UpdateState">
+        <member name="M:Ephemera.MidiLib.MidiManager.UpdateSoloMute">
             <summary>
             Handles solo/mute across all channels.
             </summary>
@@ -969,10 +878,7 @@
         <member name="P:Ephemera.MidiLib.TimeBar.Current">
             <summary>Convenience for readability.</summary>
         </member>
-        <member name="E:Ephemera.MidiLib.TimeBar.StateChange">
-            <summary>Something happened.</summary>
-        </member>
-        <member name="P:Ephemera.MidiLib.TimeBar.StateChangeEventArgs.CurrentTimeChange">
+        <member name="E:Ephemera.MidiLib.TimeBar.TimeChange">
             <summary>User changed current time.</summary>
         </member>
         <member name="M:Ephemera.MidiLib.TimeBar.#ctor">

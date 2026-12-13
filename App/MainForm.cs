@@ -133,7 +133,7 @@ namespace Nebulator.App
             // Time controller.
             timeBar.DrawColor = _settings.DrawColor;
             timeBar.SelectedColor = _settings.SelectedColor;
-            timeBar.StateChange += TimeBar_StateChange; // += TimeBar_CurrentTimeChanged;
+            timeBar.TimeChange += (_, _) => { ProcessPlay(PlayCommand.UpdateUiTime); _script?.StepTime.Set(timeBar.Current); };
             timeBar.Invalidate();
 
             tvInfo.WordWrap = _settings.WordWrap;
@@ -827,21 +827,6 @@ namespace Nebulator.App
             }
 
             return ret;
-        }
-
-        /// <summary>
-        /// User has changed the time.
-        /// </summary>
-        /// <param name="sender"></param>
-        /// <param name="e"></param>
-
-        void TimeBar_StateChange(object? sender, TimeBar.StateChangeEventArgs e)
-        {
-            if (e.CurrentTimeChange)
-            {
-                //_stepTime.Set(timeBar.Current);
-                //ProcessPlay(PlayCommand.UpdateUiTime);
-            }
         }
         #endregion
 

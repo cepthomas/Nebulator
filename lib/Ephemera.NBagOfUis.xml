@@ -335,7 +335,7 @@
             <param name="e"></param>
         </member>
         <member name="T:Ephemera.NBagOfUis.MeterType">
-            <summary>Display types.</summary>  // TODO-A Add damped/vu, peak/hold  >>> NAudio3\src\NAudio.WinForms\Gui\VolumeMeter.cs
+            <summary>Display types.</summary>  // TODO2 Add damped/vu, peak/hold  >>> NAudio3\src\NAudio.WinForms\Gui\VolumeMeter.cs
         </member>
         <member name="T:Ephemera.NBagOfUis.Meter">
             <summary>
@@ -660,6 +660,78 @@
             Handle the nudge key.
             </summary>
             <param name="e"></param>
+        </member>
+        <member name="T:Ephemera.NBagOfUis.ProgressBarEx">
+            <summary>The standard ProgressBar ignores the ForeColor property - this is the fix.</summary>
+        </member>
+        <member name="P:Ephemera.NBagOfUis.ProgressBarEx.DrawColor">
+            <summary>Drawing the active elements of a control.</summary>
+        </member>
+        <member name="P:Ephemera.NBagOfUis.ProgressBarEx.Border">
+            <summary>Border width.</summary>
+        </member>
+        <member name="M:Ephemera.NBagOfUis.ProgressBarEx.#ctor">
+            <summary>
+            Build me one.
+            </summary>
+        </member>
+        <member name="M:Ephemera.NBagOfUis.ProgressBarEx.OnPaint(System.Windows.Forms.PaintEventArgs)">
+            <summary>
+            Draw me one.
+            </summary>
+            <param name="e"></param>
+        </member>
+        <member name="T:Ephemera.NBagOfUis.ToolStripProgressBarEx">
+            <summary>Simple toolstrip container for the slider.</summary>
+        </member>
+        <member name="F:Ephemera.NBagOfUis.ToolStripProgressBarEx._pbar">
+            <summary>Contained control.</summary>
+        </member>
+        <member name="F:Ephemera.NBagOfUis.ToolStripProgressBarEx._toolTipText">
+            <summary>Last text.</summary>
+        </member>
+        <member name="P:Ephemera.NBagOfUis.ToolStripProgressBarEx.DrawColor">
+            <summary>For styling.</summary>
+        </member>
+        <member name="P:Ephemera.NBagOfUis.ToolStripProgressBarEx.Border">
+            <summary>For styling.</summary>
+        </member>
+        <member name="P:Ephemera.NBagOfUis.ToolStripProgressBarEx.Style">
+            <summary>Flavor.</summary>
+        </member>
+        <member name="P:Ephemera.NBagOfUis.ToolStripProgressBarEx.MarqueeAnimationSpeed">
+            <summary>Flavor.</summary>
+        </member>
+        <member name="P:Ephemera.NBagOfUis.ToolStripProgressBarEx.Maximum">
+            <summary>Maximum Value of the slider.</summary>
+        </member>
+        <member name="P:Ephemera.NBagOfUis.ToolStripProgressBarEx.Minimum">
+            <summary>Minimum Value of the slider.</summary>
+        </member>
+        <member name="P:Ephemera.NBagOfUis.ToolStripProgressBarEx.Step">
+            <summary>Per step resolution of this slider.</summary>
+        </member>
+        <member name="P:Ephemera.NBagOfUis.ToolStripProgressBarEx.Value">
+            <summary>The current value of the slider.</summary>
+        </member>
+        <member name="P:Ephemera.NBagOfUis.ToolStripProgressBarEx.Padding">
+            <summary>Optional border.</summary>
+        </member>
+        <member name="P:Ephemera.NBagOfUis.ToolStripProgressBarEx.ToolTipTextEx">
+            <summary>This how to do tooltips for progress. Clunky but works.</summary>
+        </member>
+        <member name="M:Ephemera.NBagOfUis.ToolStripProgressBarEx.#ctor">
+            <summary>Make one.</summary>
+        </member>
+        <member name="M:Ephemera.NBagOfUis.ToolStripProgressBarEx.ToString">
+            <summary>Pass through.</summary>
+            <returns></returns>
+        </member>
+        <member name="M:Ephemera.NBagOfUis.ToolStripProgressBarEx.Increment(System.Int32)">
+            <summary>Pass through.</summary>
+        </member>
+        <member name="M:Ephemera.NBagOfUis.ToolStripProgressBarEx.PerformStep">
+            <summary>Pass through.</summary>
         </member>
         <member name="T:Ephemera.NBagOfUis.PropertyGridEx">
             <summary>Extends the PropertyGrid to add some features.</summary>
