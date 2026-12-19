@@ -343,33 +343,33 @@
             <summary>
             Remap a value to new coordinates.
             </summary>
-            <param name="val"></param>
-            <param name="start1"></param>
-            <param name="stop1"></param>
-            <param name="start2"></param>
-            <param name="stop2"></param>
+            <param name="val">To remap</param>
+            <param name="start1">Inclusive</param>
+            <param name="stop1">Range</param>
+            <param name="start2">Inclusive</param>
+            <param name="stop2">Range</param>
             <returns></returns>
         </member>
         <member name="M:Ephemera.NBagOfTricks.MathUtils.Map(System.Double,System.Double,System.Double,System.Double,System.Double)">
             <summary>
             Remap a value to new coordinates.
             </summary>
-            <param name="val"></param>
-            <param name="start1"></param>
-            <param name="stop1"></param>
-            <param name="start2"></param>
-            <param name="stop2"></param>
+            <param name="val">To remap</param>
+            <param name="start1">Inclusive</param>
+            <param name="stop1">Range</param>
+            <param name="start2">Inclusive</param>
+            <param name="stop2">Range</param>
             <returns></returns>
         </member>
         <member name="M:Ephemera.NBagOfTricks.MathUtils.Map(System.Int32,System.Int32,System.Int32,System.Int32,System.Int32)">
             <summary>
             Remap a value to new coordinates.
             </summary>
-            <param name="val"></param>
-            <param name="start1"></param>
-            <param name="stop1"></param>
-            <param name="start2"></param>
-            <param name="stop2"></param>
+            <param name="val">To remap</param>
+            <param name="start1">Inclusive</param>
+            <param name="stop1">Range</param>
+            <param name="start2">Inclusive</param>
+            <param name="stop2">Range</param>
             <returns></returns>
         </member>
         <member name="M:Ephemera.NBagOfTricks.MathUtils.StandardDeviation(System.Collections.Generic.List{System.Double})">
@@ -406,18 +406,18 @@
             <summary>
             Bounds limits a value.
             </summary>
-            <param name="val"></param>
-            <param name="min"></param>
-            <param name="max"></param>
+            <param name="val">To constrain</param>
+            <param name="min">Inclusive</param>
+            <param name="max">Exclusive</param>
             <returns></returns>
         </member>
         <member name="M:Ephemera.NBagOfTricks.MathUtils.Constrain(System.Int32,System.Int32,System.Int32)">
             <summary>
             Bounds limits a value.
             </summary>
-            <param name="val"></param>
-            <param name="min"></param>
-            <param name="max"></param>
+            <param name="val">To constrain</param>
+            <param name="min">Inclusive</param>
+            <param name="max">Exclusive</param>
             <returns></returns>
         </member>
         <member name="M:Ephemera.NBagOfTricks.MathUtils.Constrain(System.Double,System.Double,System.Double,System.Double)">
@@ -881,7 +881,7 @@
         </member>
         <member name="M:Ephemera.NBagOfTricks.PNUT.TestRunner.RunSuites(System.String[])">
             <summary>
-            Run selected cases.
+            Run selected cases. TODO warn about invalid which names.
             </summary>
             <param name="which">List of test suites to run - if suite name starts with which.</param>
         </member>
@@ -898,6 +898,12 @@
         </member>
         <member name="F:Ephemera.NBagOfTricks.PNUT.TestSuite.INFO">
             <summary>Report visual marker.</summary>
+        </member>
+        <member name="F:Ephemera.NBagOfTricks.PNUT.TestSuite.UNKNOWN_FILE">
+            <summary>Default.</summary>
+        </member>
+        <member name="F:Ephemera.NBagOfTricks.PNUT.TestSuite.UNKNOWN_LINE">
+            <summary>Default.</summary>
         </member>
         <member name="P:Ephemera.NBagOfTricks.PNUT.TestSuite.CaseCnt">
             <summary>Accumulated count.</summary>
@@ -956,35 +962,66 @@
             <param name="value"></param>
         </member>
         <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.Assert(System.Boolean,System.String,System.String,System.String,System.Int32)">
+            <summary>General purpose assert. Step fails if condition is false.</summary>
+            <returns>Pass</returns>
+        </member>
+        <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.AssertTrue(System.Boolean,System.String,System.Int32)">
+            <summary>Checks whether the given condition is true.</summary>
+            <returns>Pass</returns>
+        </member>
+        <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.AssertFalse(System.Boolean,System.String,System.Int32)">
+            <summary>Checks whether the given condition is false.</summary>
+            <returns>Pass</returns>
+        </member>
+        <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.AssertNull(System.Object,System.String,System.Int32)">
+            <summary>Checks whether the arg is null.</summary>
+            <returns>Pass</returns>
+        </member>
+        <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.AssertNotNull(System.Object,System.String,System.Int32)">
+            <summary>Checks whether the arg is not null.</summary>
+            <returns>Pass</returns>
+        </member>
+        <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.AssertEqual``1(``0,``0,System.String,System.Int32)">
+            <summary>Checks whether the first argument is equal to the second.</summary>
+            <returns>Pass</returns>
+        </member>
+        <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.AssertNotEqual``1(``0,``0,System.String,System.Int32)">
+            <summary>Checks whether the first argument is not equal to the second.</summary>
+            <returns>Pass</returns>
+        </member>
+        <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.AssertLess``1(``0,``0,System.String,System.Int32)">
+            <summary>Checks whether the first argument is less than the second.</summary>
+            <returns>Pass</returns>
+        </member>
+        <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.AssertLessOrEqual``1(``0,``0,System.String,System.Int32)">
+            <summary>Checks whether the first argument is less than or equal to the second.</summary>
+            <returns>Pass</returns>
+        </member>
+        <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.AssertGreater``1(``0,``0,System.String,System.Int32)">
+            <summary>Checks whether the first argument is greater than the second.</summary>
+            <returns>Pass</returns>
+        </member>
+        <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.AssertGreaterOrEqual``1(``0,``0,System.String,System.Int32)">
+            <summary>Checks whether the first argument is greater than or equal to the second.</summary>
+            <returns>Pass</returns>
+        </member>
+        <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.AssertClose(System.Double,System.Double,System.Double,System.String,System.Int32)">
             <summary>
-            General purpose assert. Step fails if condition is false.
+            Checks whether the first argument is within the given tolerance from the second argument.
+            This is useful for comparing floating point values.
             </summary>
-            <param name="condition"></param>
-            <param name="message"></param>
-            <param name="expr"></param>
-            <param name="file"></param>
-            <param name="line"></param>
-            <returns></returns>
+            <returns>Pass</returns>
+        </member>
+        <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.AssertStringContains(System.String,System.String,System.String,System.Int32)">
+            <summary>Check for part of a string.</summary>
+            <returns>Pass</returns>
         </member>
         <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.Throws(System.Type,System.Action,System.String,System.String,System.Int32)">
-            <summary>
-            Does the Action code throw?
-            </summary>
-            <param name="exType"></param>
-            <param name="act"></param>
-            <param name="message"></param>
-            <param name="file"></param>
-            <param name="line"></param>
+            <summary>Does the Action throw?</summary>
             <returns>Thrown exception for examination or null if no throw.</returns>
         </member>
         <member name="M:Ephemera.NBagOfTricks.PNUT.TestSuite.ThrowsNot(System.Action,System.String,System.String,System.Int32)">
-            <summary>
-            Does the Action code not throw?
-            </summary>
-            <param name="act"></param>
-            <param name="message"></param>
-            <param name="file"></param>
-            <param name="line"></param>
+            <summary>Does the Action not throw?</summary>
             <returns>Thrown exception for examination or null if no throw.</returns>
         </member>
         <member name="F:Ephemera.NBagOfTricks.SettingsCore._fp">
