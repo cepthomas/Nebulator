@@ -22,9 +22,7 @@
             <param name="options"></param>
         </member>
         <member name="T:Ephemera.NBagOfUis.ClickGrid">
-            <summary>
-            ClickGrid control.
-            </summary>
+            <summary>ClickGrid control.</summary>
         </member>
         <member name="F:Ephemera.NBagOfUis.ClickGrid._stateTypes">
             <summary>State enumeration.</summary>
@@ -185,9 +183,7 @@
             <param name="e"></param>
         </member>
         <member name="T:Ephemera.NBagOfUis.FilTree">
-            <summary>
-            Tree control with file type filters.
-            </summary>
+            <summary>Tree control with file type filters.</summary>
         </member>
         <member name="P:Ephemera.NBagOfUis.FilTree.RecentFiles">
             <summary>Client may supply these.</summary>
@@ -334,13 +330,11 @@
             </summary>
             <param name="e"></param>
         </member>
-        <member name="T:Ephemera.NBagOfUis.MeterType">
-            <summary>Display types.</summary>  // TODO2 Add damped/vu, peak/hold  >>> NAudio3\src\NAudio.WinForms\Gui\VolumeMeter.cs
-        </member>
         <member name="T:Ephemera.NBagOfUis.Meter">
-            <summary>
-            Implements a rudimentary volume meter.
-            </summary>
+            <summary>Implements a rudimentary meter for data display - not best for audio.</summary>
+        </member>
+        <member name="T:Ephemera.NBagOfUis.Meter.MeterStyle">
+            <summary>Display types.</summary>
         </member>
         <member name="F:Ephemera.NBagOfUis.Meter._buff">
             <summary>Storage.</summary>
@@ -363,7 +357,7 @@
         <member name="P:Ephemera.NBagOfUis.Meter.DrawColor">
             <summary>For styling.</summary>
         </member>
-        <member name="P:Ephemera.NBagOfUis.Meter.MeterType">
+        <member name="P:Ephemera.NBagOfUis.Meter.Style">
             <summary>How the meter responds.</summary>
         </member>
         <member name="P:Ephemera.NBagOfUis.Meter.Minimum">
@@ -377,7 +371,7 @@
         </member>
         <member name="M:Ephemera.NBagOfUis.Meter.#ctor">
             <summary>
-            Basic volume meter.
+            Basic meter.
             </summary>
         </member>
         <member name="M:Ephemera.NBagOfUis.Meter.Dispose(System.Boolean)">
@@ -393,7 +387,7 @@
         </member>
         <member name="M:Ephemera.NBagOfUis.Meter.AddValue(System.Double)">
             <summary>
-            Add a new data point. If Log, this will convert for you.
+            Add a new data point.
             </summary>
             <param name="val"></param>
         </member>
@@ -408,7 +402,7 @@
             </summary>
         </member>
         <member name="T:Ephemera.NBagOfUis.ToolStripMeter">
-            <summary>Simple toolstrip container for the meter.</summary>
+            <summary>Toolstrip container for Meter.</summary>
         </member>
         <member name="F:Ephemera.NBagOfUis.ToolStripMeter._meter">
             <summary>Contained control.</summary>
@@ -419,7 +413,7 @@
         <member name="P:Ephemera.NBagOfUis.ToolStripMeter.DrawColor">
             <summary>For styling.</summary>
         </member>
-        <member name="P:Ephemera.NBagOfUis.ToolStripMeter.MeterType">
+        <member name="P:Ephemera.NBagOfUis.ToolStripMeter.Style">
             <summary>How the meter responds.</summary>
         </member>
         <member name="P:Ephemera.NBagOfUis.ToolStripMeter.Minimum">
@@ -498,79 +492,8 @@
             <param name="sender"></param>
             <param name="e"></param>
         </member>
-        <member name="T:Ephemera.NBagOfUis.Pan">
-            <summary>
-            Pan slider control
-            </summary>
-        </member>
-        <member name="F:Ephemera.NBagOfUis.Pan._value">
-            <summary> </summary>
-        </member>
-        <member name="F:Ephemera.NBagOfUis.Pan._brush">
-            <summary>The brush.</summary>
-        </member>
-        <member name="F:Ephemera.NBagOfUis.Pan._format">
-            <summary>For drawing text.</summary>
-        </member>
-        <member name="P:Ephemera.NBagOfUis.Pan.Value">
-            <summary>The current Pan setting.</summary>
-        </member>
-        <member name="P:Ephemera.NBagOfUis.Pan.DrawColor">
-            <summary>For styling.</summary>
-        </member>
-        <member name="E:Ephemera.NBagOfUis.Pan.ValueChanged">
-            <summary>True when pan value changed.</summary>
-        </member>
-        <member name="M:Ephemera.NBagOfUis.Pan.#ctor">
-            <summary>
-            Creates a new Pan control.
-            </summary>
-        </member>
-        <member name="M:Ephemera.NBagOfUis.Pan.Dispose(System.Boolean)">
-            <summary>
-            Clean up any resources being used.
-            </summary>
-            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
-        </member>
-        <member name="M:Ephemera.NBagOfUis.Pan.InitializeComponent">
-            <summary>
-            Designer.
-            </summary>
-        </member>
-        <member name="M:Ephemera.NBagOfUis.Pan.OnPaint(System.Windows.Forms.PaintEventArgs)">
-            <summary>
-            Draw control.
-            </summary>
-        </member>
-        <member name="M:Ephemera.NBagOfUis.Pan.OnMouseMove(System.Windows.Forms.MouseEventArgs)">
-            <summary>
-            Handle dragging.
-            </summary>
-        </member>
-        <member name="M:Ephemera.NBagOfUis.Pan.OnMouseDown(System.Windows.Forms.MouseEventArgs)">
-            <summary>
-            Handle dragging.
-            </summary>
-        </member>
-        <member name="M:Ephemera.NBagOfUis.Pan.SetValueFromMouse(System.Windows.Forms.MouseEventArgs)">
-            <summary>
-            Calculate position.
-            </summary>
-            <param name="e"></param>
-        </member>
-        <member name="M:Ephemera.NBagOfUis.Pan.OnKeyDown(System.Windows.Forms.KeyEventArgs)">
-            <summary>
-            Handle the nudge key.
-            </summary>
-            <param name="e"></param>
-        </member>
-        <member name="T:Ephemera.NBagOfUis.Taper">
-            <summary></summary>
-        </member>
         <member name="T:Ephemera.NBagOfUis.Pot">
-            <summary>
-            Control potentiometer.
-            </summary>
+            <summary>Simple potentiometer.</summary>
         </member>
         <member name="F:Ephemera.NBagOfUis.Pot._resetVal">
             <summary>If user resets. This is the first value assigned to Value.</summary>
@@ -595,9 +518,6 @@
         </member>
         <member name="P:Ephemera.NBagOfUis.Pot.Label">
             <summary>Name etc.</summary>
-        </member>
-        <member name="P:Ephemera.NBagOfUis.Pot.Taper">
-            <summary>Taper.</summary>
         </member>
         <member name="P:Ephemera.NBagOfUis.Pot.Resolution">
             <summary>Per step resolution of this pot.</summary>
@@ -662,7 +582,7 @@
             <param name="e"></param>
         </member>
         <member name="T:Ephemera.NBagOfUis.ProgressBarEx">
-            <summary>The standard ProgressBar ignores the ForeColor property - this is the fix.</summary>
+            <summary>The standard ProgressBar ignores the ForeColor and Border properties - this is the fix.</summary>
         </member>
         <member name="P:Ephemera.NBagOfUis.ProgressBarEx.DrawColor">
             <summary>Drawing the active elements of a control.</summary>
@@ -682,7 +602,7 @@
             <param name="e"></param>
         </member>
         <member name="T:Ephemera.NBagOfUis.ToolStripProgressBarEx">
-            <summary>Simple toolstrip container for the slider.</summary>
+            <summary>Toolstrip container for ProgressBarEx.</summary>
         </member>
         <member name="F:Ephemera.NBagOfUis.ToolStripProgressBarEx._pbar">
             <summary>Contained control.</summary>
@@ -805,9 +725,7 @@
             <returns>List of tuples of name, category.</returns>
         </member>
         <member name="T:Ephemera.NBagOfUis.Slider">
-            <summary>
-            Slider control.
-            </summary>
+            <summary>Generic slider control.</summary>
         </member>
         <member name="F:Ephemera.NBagOfUis.Slider._resetVal">
             <summary>If user resets. This is the first value assigned to Value.</summary>
@@ -890,7 +808,7 @@
             <param name="e"></param>
         </member>
         <member name="T:Ephemera.NBagOfUis.ToolStripSlider">
-            <summary>Simple toolstrip container for the slider.</summary>
+            <summary>Toolstrip container for Slider.</summary>
         </member>
         <member name="F:Ephemera.NBagOfUis.ToolStripSlider._slider">
             <summary>Contained control.</summary>
@@ -1006,7 +924,10 @@
             <summary>Selector for monospaced fonts.</summary>
         </member>
         <member name="T:Ephemera.NBagOfUis.WaitCursor">
-            <summary>Class that provides a better wait cursor. Clients should use it with using (new WaitCursor()) { slow code }</summary>
+            <summary>
+            Class that provides a better wait cursor.
+            Clients should use it with using (new WaitCursor()) { slow code }
+            </summary>
         </member>
         <member name="F:Ephemera.NBagOfUis.WaitCursor.m_cursorOld">
             <summary>Restore original cursor</summary>
